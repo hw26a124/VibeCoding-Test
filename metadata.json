@@ -1,0 +1,6 @@
+{
+  "name": "洗濯物遠投ゲーム",
+  "description": "洗濯物をタイミングよく振り回して、大空へ向かって遠投し、飛距離を競う物理アクションゲーム。様々な洗濯物の特性（空気抵抗、重さ）を考慮した軌道シミュレーションと、AI（Gemini）による爆笑実況コメンタリー付き！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
